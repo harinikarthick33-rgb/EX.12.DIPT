@@ -1,4 +1,4 @@
-# EX.12 - EXP-12---Face-Detection-with-Haar-Cascades
+# EXP-12---Face-Detection-with-Haar-Cascades
 # NAME: Harini V K
 # REGISTER NO: 212225220036
 
